@@ -1,0 +1,15 @@
+services:
+  faceweb:
+    container_name: faceweb
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./media:/media
+      - ./models:/models:ro
+      - ./data:/data
+    restart: unless-stopped
