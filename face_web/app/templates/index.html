@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline Face Web</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main>
+    <h1>Offline Face Recognition Web</h1>
+    <p>Service is running.</p>
+    <ul>
+      <li>Media root: {{ settings.media_root }}</li>
+      <li>Model dir: {{ settings.models_dir }}</li>
+      <li>Top-K: {{ settings.top_k }}</li>
+      <li>Min score: {{ settings.min_score }}</li>
+      <li>Camera enabled: {{ settings.camera_enable }}</li>
+    </ul>
+  </main>
+</body>
+</html>
